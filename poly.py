@@ -9,6 +9,8 @@ Usage:
     python polymarket_orderbook.py btc-updown-15m-1768273200
 """
 
+from constants import GAMMA_API_BASE, CLOB_API_BASE
+
 import requests
 import json
 import sys

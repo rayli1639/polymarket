@@ -1,2 +1,3 @@
-BASE_URL = "https://clob.polymarket.com"
-GAMMA_URL = "https://gamma-api.polymarket.com"
+GAMMA_API_BASE = "https://gamma-api.polymarket.com"
+CLOB_API_BASE = "https://clob.polymarket.com"
+
